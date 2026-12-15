@@ -2,6 +2,14 @@
 
 A local portfolio MVP for AI-assisted Python repository investigation, safe patch validation and selected Docker-isolated test workflows.
 
+## Try the recorded demo
+
+Start the app using the [Windows quick start](#quick-start--windows--python-313), then open the recorded **ItsDangerous comparison**. Inspect the baseline, deliberate failure, and repair. Download the unified diff and JSON report from the interface. The recorded flow runs without a Gemini key or Docker.
+
+Browser UI → FastAPI → SQLite job queue → proposal or reviewed exercise → full-file validation → report. For supported profiles, a fresh run can execute selected tests in Docker on a disposable copy. The backend controls file access and test execution. Gemini proposes edits when the user consents to share selected source.
+
+[Five-minute walkthrough](PROJECT-DELIVERY.md#five-minute-demo) · [Recorded comparison](backend/itsdangerous_comparison_results.json) · [Worker recovery evidence](backend/real_worker_recovery_results.json)
+
 ## Features
 
 - FastAPI backend and responsive browser interface.
